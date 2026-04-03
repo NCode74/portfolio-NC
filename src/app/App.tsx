@@ -175,7 +175,7 @@ export default function App() {
         <span>{isDark ? 'Mode clair' : 'Mode sombre'}</span>
       </button>
 
-      <section className="relative flex min-h-screen items-center justify-center overflow-hidden px-6 pb-24 pt-10 md:pb-26 md:pt-14">
+      <section className="relative flex min-h-screen items-center justify-center overflow-hidden px-6 pb-24 pt-[10px] md:pb-26 md:pt-[10px]">
         <div className="absolute inset-0 opacity-100">
           <div
             className="absolute left-10 top-20 h-96 w-96 rounded-full blur-[120px]"
